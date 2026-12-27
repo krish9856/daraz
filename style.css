@@ -1,0 +1,68 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+.container{
+    width:80% fit-content;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin: 100px auto;
+}
+
+.con1{
+    background-color: rgb(232, 221, 221);
+    width: 250px;
+    
+}
+
+.img{
+    width: 90%;
+    margin-left: 12.5px;
+
+
+}
+
+.details{
+    width: 250px;
+    font-size: 15px;
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 50;
+    word-spacing: 2px;
+   
+   
+
+    font-weight: none;
+    letter-spacing: -1px;
+    font-weight: none;
+    margin: 0px 10px;
+}
+
+.price{
+    margin-top: 0px;
+    font-size: 25px;
+    font-weight: bold;
+    color: #F85606;  
+}
+
+.total-price{
+    display: flex;
+    color: rgb(114, 132, 147);
+    font-size: 13px;
+    word-spacing: 30px;
+}
+
+.dis    {
+    text-decoration: line-through;
+    
+}
+
+p{
+    margin: 0px 10px;
+}
+
